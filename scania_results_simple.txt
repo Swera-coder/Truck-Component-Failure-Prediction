@@ -1,0 +1,49 @@
+Baseline cost: 1957338
+Balanced cost: 1876786
+Cost-Sensitive cost: 1986773
+
+=== Baseline ===
+              precision    recall  f1-score   support
+
+           0       0.97      0.89      0.93    173447
+           1       0.00      0.01      0.00       532
+           2       0.00      0.00      0.00       577
+           3       0.00      0.02      0.01       884
+           4       0.02      0.07      0.03      2734
+
+    accuracy                           0.87    178174
+   macro avg       0.20      0.20      0.20    178174
+weighted avg       0.95      0.87      0.91    178174
+
+=== Balanced ===
+              precision    recall  f1-score   support
+
+           0       0.98      0.89      0.93    173447
+           1       0.00      0.11      0.01       532
+           2       0.00      0.00      0.00       577
+           3       0.00      0.00      0.00       884
+           4       0.01      0.01      0.01      2734
+
+    accuracy                           0.87    178174
+   macro avg       0.20      0.20      0.19    178174
+weighted avg       0.95      0.87      0.91    178174
+
+=== Cost-Sensitive ===
+              precision    recall  f1-score   support
+
+           0       0.97      0.99      0.98    173447
+           1       0.00      0.00      0.00       532
+           2       0.00      0.00      0.00       577
+           3       0.01      0.00      0.00       884
+           4       0.08      0.00      0.01      2734
+
+    accuracy                           0.97    178174
+   macro avg       0.21      0.20      0.20    178174
+weighted avg       0.95      0.97      0.96    178174
+
+CM Cost-Sensitive:
+[[172050    469    698     84    146]
+ [   524      0      4      4      0]
+ [   577      0      0      0      0]
+ [   872      9      2      1      0]
+ [  2682      8     31      0     13]]
